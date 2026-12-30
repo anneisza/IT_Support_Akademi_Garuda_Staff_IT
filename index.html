@@ -1488,7 +1488,7 @@
         t.src = "https://www.clarity.ms/tag/" + i;
         y = l.getElementsByTagName(r)[0];
         y.parentNode.insertBefore(t, y);
-      })(window, document, "clarity", "script", "100wub71177");
+      })(window, document, "clarity", "script", "1013cyi2n3r");
     </script>
   </head>
   <body>
@@ -2589,7 +2589,7 @@
         dlg(`<h3>Resolve Ticket</h3>
     <label for="sv">Solution <span aria-hidden="true">*</span></label>
     <textarea id="sv" placeholder="Describe the final solution…">${esc(v)}</textarea>
-    <p class="hint">This ticket will be marked as resolved once confirmed by Customer Service.</p>
+    <p class="hint">This ticket will be marked as Resolved and sent to Customer Service for confirmation.</p>
     <div class="row"><button class="btn" data-close>Cancel</button><button class="btn primary" id="go" ${v.trim() ? "" : "disabled"}>Continue</button></div>`);
         const ta = $("#sv");
         ta.setSelectionRange(v.length, v.length);
@@ -2622,7 +2622,7 @@
         dlg(`<h3>Transfer Ticket?</h3>
     <label for="ci">New staff</label>
     <div class="combo"><input id="ci" placeholder="Choose a new staff" autocomplete="off"><ul id="cl"></ul></div>
-    <p class="hint">Progress history is retained and the ticket status remains unchanged.</p>
+<p class="hint">Progress history is retained and the ticket status remains unchanged.</p>
     <div class="row"><button class="btn" data-close>Cancel</button><button class="btn primary" id="go" disabled>Continue</button></div>`);
         const draw = () => {
           const q = $("#ci").value.toLowerCase();
@@ -3027,7 +3027,7 @@
             const kata = S.from ? "Resume" : "Process";
             dlg(
               `<h3>${kata} this Ticket?</h3>
-      <p class="hint" style="margin:0">Progress history is retained and the ticket status remains unchanged.</p>
+<p class="hint" style="margin:0">The ticket status will change to In Progress.</p>
       <div class="row"><button class="btn" id="no">Cancel</button><button class="btn muda" id="yes">Yes</button></div>`,
               true,
             );
@@ -3042,7 +3042,7 @@
                   : "Ticket status changed to In Progress",
                 isNew: true,
               });
-              S.toast = "The progress saved successfully.";
+              S.toast = "Ticket status changed to In Progress.";
               close();
               render();
             };
